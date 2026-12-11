@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# 测试产物（本地跑 parse/build 不会污染 git）
+preview/
+*.preview.html
+flow.md
+frames.json
+interactions.json
+rules.json
